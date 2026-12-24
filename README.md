@@ -8,11 +8,13 @@ TBD
 
 | Status | Task | Owner |
 | --- | --- | --- |
-| | Calculate Baseline for Qwen3.8-27B without system prompt modification (complete_task() fix) | Temirlan |
-| | Calculate Baseline for Qwen3.6-27B with system prompt modification (complete_task() fix) | Misha |
-| | Make sure Claude Code is killing it with system prompt modification (reverse engineering fix) | Misha |
-| | Think about Routing + Learning | Temirlan |
-| | Move to AppWorld | Maxim |
+| | Evaluate Experience Aggregation (Learning from Experience) | Temirlan |
+| | Reach the Baseline accuracy with the Verifier | Maxim |
+| :white_check_mark: | Calculate Baseline for Qwen3.8-27B without system prompt modification (complete_task() fix) | Temirlan |
+| :white_check_mark: | Calculate Baseline for Qwen3.6-27B with system prompt modification (complete_task() fix) | Misha |
+| :white_check_mark: | Make sure Claude Code is killing it with system prompt modification (reverse engineering fix) | Misha |
+| :white_check_mark: | Think about Routing + Learning | Temirlan |
+| :white_check_mark: | Move to AppWorld | Maxim |
 | :white_check_mark: | Test harness-related approaches and methods Maxim has already found for accuracy improve. In case they fail, analyze the possible reasons for this | Maxim |
 | :white_check_mark: | Evaluate verification. In case it fails, analyze why and make it work. Calculate the accuracy for the verifier | Temirlan |
 | :white_check_mark: | List harness-related approaches and methods for accuracy improve | Maria |
